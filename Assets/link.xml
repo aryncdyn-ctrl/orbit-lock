@@ -1,0 +1,15 @@
+<linker>
+  <!-- Prevent IL2CPP managed-code stripper from removing Firebase types.
+       Firebase uses reflection extensively; without this the app crashes at runtime. -->
+  <assembly fullname="Firebase.App"       preserve="all" />
+  <assembly fullname="Firebase.Auth"      preserve="all" />
+  <assembly fullname="Firebase.Firestore" preserve="all" />
+  <assembly fullname="Firebase.Platform"  preserve="all" />
+  <assembly fullname="Firebase.TaskExtension" preserve="all" />
+  <assembly fullname="Google.MiniJson"    preserve="all" />
+
+  <!-- Unity core assemblies that Firebase interacts with -->
+  <assembly fullname="UnityEngine"        preserve="all" />
+  <assembly fullname="System"             preserve="all" />
+  <assembly fullname="System.Core"        preserve="all" />
+</linker>

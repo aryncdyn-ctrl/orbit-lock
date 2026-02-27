@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "553611736846",
+    "project_id": "orbit-lock",
+    "storage_bucket": "orbit-lock.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:553611736846:android:c691a4509bedbb3104c95f",
+        "android_client_info": {
+          "package_name": "com.orbitlock.android"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbHmKv29KKqXAHhUA2s5ZVLudI0Wo8OeI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
